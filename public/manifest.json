@@ -1,0 +1,9 @@
+{
+  "name": "PriyoLink — Interactive Surprises",
+  "short_name": "PriyoLink",
+  "description": "Create & share personalized interactive digital cards in seconds.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff1f2",
+  "theme_color": "#e11d48"
+}
